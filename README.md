@@ -8,8 +8,12 @@
 - https://notebooklm.link.google/pdI8oY0kOVeV
   
 # Ouça o PodCast 
-- https://notebooklm.link.google/DycaN6fUOm19
-  
+- Ouça agora: https://notebooklm.link.google/DycaN6fUOm19
+
+# PERSONA E MAPA DE EMPATIA
+<img width="2400" height="1792" alt="Gemini_Generated_Image_v4b65v4b65v4b65v" src="https://github.com/user-attachments/assets/9b5c6576-ee47-42f5-8921-dbcf4b9ba0c9" />
+
+
 # Mind Map
 <img width="2534" height="1336" alt="NotebookLM Mind Map (15)" src="https://github.com/user-attachments/assets/efa32e3d-4291-40d2-96d6-dc9fc730df6e" />
 
