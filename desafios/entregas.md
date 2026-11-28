@@ -468,3 +468,51 @@ if __name__ == "__main__":
     else:
         run_streamlit_app()
 
+# 📦 2. Arquivo de Dependências: requirements.txt
+streamlit>=1.30.0
+pydantic>=2.5.0
+scikit-learn>=1.3.0
+numpy>=1.24.0
+
+# 📘 3. Arquivo de Documentação do Repositório: README.md
+# 🚁 REH-Bot: Assistente Conversacional Inteligente para Rotas Especiais de Helicóptero
+
+**Disciplina:** Processamento de Linguagem Natural (NLP) e Chatbots (Turma ENGSW01)  
+**Docente:** Prof. Mentor Cloves Rocha  
+**Projeto Técnico Final (Desafio em Equipe - Valendo de 0,0 a 10,0 pontos)**
+
+---
+
+## 📌 Visão Geral do Sistema
+O **REH-Bot** é um protótipo operacional de chatbot com arquitetura **RAG (Retrieval-Augmented Generation)** e **saída estruturada tipada em Pydantic V2**. Ele auxilia pilotos no planejamento de tráfego VFR em Regiões Terminal (TMA), fornecendo altitudes em pés (ft), waypoints de notificação e restrições meteorológicas com garantia de zero alucinação.
+
+---
+
+## 🛠️ Arquitetura dos Módulos
+
+1. **Módulo 1: Prompt de Sistema & Fallback (2,5 pts)**
+   - Decomposição nas 5 Partes Canônicas: `ROLE_AND_IDENTITY`, `CONTEXT_AND_GOALS`, `CONSTRAINTS_AND_SAFETY`, `INPUT_OUTPUT_SCHEMA` e `FALLBACK_AND_HANDOFF`.
+   - Matriz de Fallback em 3 níveis (L1 Clarificação ➔ L2 Menu Guiado ➔ L3 Handoff ATC).
+2. **Módulo 2: Ingestão de Dados & RAG Engine (2,5 pts)**
+   - Motor de busca semântica em memória com `TF-IDF` e boost de código de corredor REH para garantia de precisão astronômica.
+3. **Módulo 3: Execução Interativa & Pydantic V2 (3,0 pts)**
+   - Interface completa em `Streamlit`.
+   - Validação estrita via esquema `REHBotResponse`.
+   - Gestão de memória via **Janela Deslizante (Sliding Window)** preservando o System Prompt.
+4. **Módulo 4: Repositório & Demonstração (2,0 pts)**
+   - Código modularizado, suíte de testes CLI integrada e documentação completa.
+
+---
+
+## 🚀 Como Executar o Projeto
+
+1. Instale as dependências:
+   ```bash
+   pip install -r requirements.txt
+
+# Execute os testes unitários via CLI:
+python3 projeto_final_reh.py --test
+Suba a aplicação interativa no navegador:
+streamlit run projeto_final_reh.py
+
+# Sucesso na jornada!
